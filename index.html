@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fuga FM • Baixo Farol</title>
+<meta name="description" content="Jogue Fuga FM em 3D. Uma noite em São Paulo, doze quadras, uma DJ e uma confissão montada.">
+<meta name="theme-color" content="#110d23">
+<meta property="og:image" content="https://pscfredteixeira.github.io/jogo/art/capa.webp">
+<link rel="preload" as="image" href="./art/capa.webp">
+<link rel="icon" type="image/svg+xml" href="icone.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Bairro do Baixo Farol em 3D"></canvas>
+<main id="home">
+ <div class="brand"><i class="waves"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></i> BAIXO FAROL <span>/</span> SÃO PAULO</div>
+ <div class="cover">
+  <h1>FUGA <em>FM</em></h1>
+  <div class="dial" aria-hidden="true"><i></i><span>88</span><span>90</span><span>92</span><span>94</span><span>96</span><span>98</span><span>100</span><span>102</span><span>104</span><span>106</span><span>108</span></div>
+  <p>A voz é sua. Quem montou a confissão?</p>
+  <div class="menus">
+   <button id="start" class="cta" disabled><b class="play"></b><span>Carregando</span></button>
+   <button id="controls" class="ghost"><svg viewBox="0 0 26 20"><rect x="1" y="2" width="24" height="16" rx="3"/><path d="M5 7h2m2 0h2m2 0h2m2 0h2M5 10h2m2 0h2m2 0h2m2 0h2M8 14h10"/></svg>Como jogar</button>
+  </div>
+  <span id="loaderror" role="alert"></span>
+ </div>
+ <footer><span class="dot"></span> FUGA FM <span class="muted"> &nbsp;•&nbsp; 99,5 MHz</span></footer>
+</main>
+<div id="hud" hidden>
+ <div id="status"><div class="micro"><i></i><span id="chapter"></span></div><strong id="mission"></strong><div id="todo"></div><div id="alert" hidden></div></div>
+ <button id="radar" aria-label="Abrir mapa"><canvas id="mini" width="480" height="360"></canvas><span id="where"></span></button>
+ <div id="bearing" hidden><i></i><span></span></div>
+ <div id="center"><div id="sub" role="status" hidden></div><div id="prompt"></div></div>
+ <div id="speed" hidden><strong>0</strong> KM/H</div>
+ <div id="keys"></div>
+ <div id="mobile">
+  <div id="stick"><i></i></div>
+  <button data-action="KeyF" id="getin">Carro</button><button data-action="KeyE" id="use">Ação</button><button data-action="Space" id="jump">Pular</button>
+ </div>
+</div>
+<nav id="top">
+ <button id="sound" aria-label="Desligar som" title="Som"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M16 8q4 4 0 8M19 5q7 7 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg></button>
+ <button id="fullscreen" aria-label="Alternar tela cheia" title="Tela cheia"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+ <button id="pause" hidden aria-label="Pausar" title="Pausar"><svg viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="4"/></svg></button>
+</nav>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="heading" hidden>
+ <div class="card">
+  <div id="kicker" class="micro"></div><h2 id="heading"></h2><div id="body"></div>
+  <canvas id="map" width="940" height="730" hidden></canvas>
+  <div id="choices"></div>
+ </div>
+</div>
+<noscript>Ative o JavaScript para abrir o jogo.</noscript>
+<script type="module" src="./inicio.js"></script>
+</body></html>
