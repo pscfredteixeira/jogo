@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="907" viewBox="0 0 1200 907" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">Fuga FM · Mapa do Baixo Farol</title>
+<desc id="descricao">Bairro de doze quadras. Na primeira missão, saia do Clube Vão em C2 e chegue ao Cine Farol em C1. A rota curta passa a pé pela Praça do Disco e pela Galeria. De carro, faça a volta pela avenida leste e pela rua ao norte. Mapa esquemático.</desc>
+<defs>
+  <g id="predios">
+    <rect width="226" height="181" rx="12" fill="#494571"/>
+    <g fill="#625e90">
+      <path d="M10 10H76V38H35V65H10Z M83 10H133V46H83Z M140 10H216V65H180V36H140Z"/>
+      <path d="M10 115H63V152H121V171H10Z M128 125H164V171H128Z M171 143H195V108H216V171H171Z"/>
+    </g>
+    <g fill="#8884ae">
+      <rect x="18" y="17" width="24" height="6"/><rect x="92" y="23" width="13" height="12"/>
+      <rect x="187" y="19" width="21" height="8"/><rect x="17" y="142" width="13" height="13"/>
+      <path d="M143 133h6v27h-6zm58-13h8v28h-8z"/>
+    </g>
+  </g>
+  <g id="faixa" stroke="#bab1d1" stroke-width="3.6">
+    <path d="M0 0v24 M8 0v24 M16 0v24 M24 0v24 M32 0v24"/>
+  </g>
+  <g id="seta"><path d="M-13 -13 14 0 -13 13Z" fill="#ff815d"/></g>
+  <g id="interior"><rect width="14" height="14" rx="2" fill="#70ebeb"/></g>
+  <g id="ponto"><circle r="17" fill="#17152d" stroke="#fff8e9" stroke-width="5"/><circle r="6" fill="#fff8e9"/></g>
+</defs>
+<rect width="1200" height="907" fill="#17152d"/>
+<g fill="#fff9eb" font-family="Arial, sans-serif">
+  <text x="64" y="53" font-weight="bold" font-size="32" letter-spacing="2">BAIXO FAROL</text>
+  <text x="1118" y="50" text-anchor="end" font-size="21" letter-spacing="1.5">600 × 450 M  /  12 QUADRAS</text>
+  <text x="1162" y="51" text-anchor="middle" font-size="20" font-weight="bold">N</text>
+  <path d="M1151 31 1162 6 1173 31 1162 26Z" fill="#fff9eb"/>
+</g>
+<g stroke="#686280" stroke-width="2.4" stroke-dasharray="15 12" fill="none">
+  <path d="M80 95H1120V740H80Z M340 95V740 M860 95V740 M600 95V155 M600 475V740 M80 310H1120 M80 525H1120"/>
+</g>
+<g>
+  <use xlink:href="#predios" x="97" y="112"/>
+  <use xlink:href="#predios" x="357" y="112"/>
+  <use xlink:href="#predios" x="617" y="112"/>
+  <use xlink:href="#predios" x="877" y="112"/>
+  <use xlink:href="#predios" x="97" y="327"/>
+  <rect x="357" y="327" width="226" height="181" rx="12" fill="#255655"/>
+  <g fill="#3b8174">
+    <circle cx="397" cy="364" r="24"/><circle cx="373" cy="391" r="10"/><circle cx="469" cy="350" r="13"/><circle cx="533" cy="469" r="25"/><circle cx="386" cy="486" r="14"/>
+    <circle cx="554" cy="362" r="18"/><circle cx="445" cy="466" r="27"/>
+  </g>
+  <path d="M364 495 565 337 M363 416 570 454" stroke="#53988b" stroke-width="6" opacity=".65"/>
+  <use xlink:href="#predios" x="617" y="327"/>
+  <use xlink:href="#predios" x="877" y="327"/>
+  <use xlink:href="#predios" x="97" y="542"/>
+  <use xlink:href="#predios" x="357" y="542"/>
+  <use xlink:href="#predios" x="617" y="542"/>
+  <use xlink:href="#predios" x="877" y="542"/>
+  <path d="M97 712 312 542" stroke="#393657" stroke-width="34"/>
+  <path d="M97 712 312 542" stroke="#8d85a7" stroke-width="2" stroke-dasharray="13 12"/>
+  <path d="M582 182H618V290H582Z M582 329H618V437H582Z" fill="#343154"/>
+  <g stroke="#8176a2" stroke-width="4">
+    <path d="M587 190v91m9-91v91m9-91v91m9-91v91 M587 337v91m9-91v91m9-91v91m9-91v91"/>
+  </g>
+  <use xlink:href="#faixa" x="381" y="298"/><use xlink:href="#faixa" x="189" y="513"/>
+  <use xlink:href="#faixa" x="977" y="298"/><use xlink:href="#faixa" x="976" y="513"/>
+</g>
+<g font-family="Arial, sans-serif" letter-spacing="1.5" font-size="17" text-anchor="middle" fill="#c8c3df">
+  <rect x="102" y="82" width="216" height="24" fill="#17152d"/>
+  <text x="210" y="101">RUA DA ANTENA</text>
+  <rect x="105" y="298" width="210" height="23" fill="#17152d"/>
+  <text x="210" y="316">RUA DO CINE</text>
+  <rect x="359" y="513" width="224" height="24" fill="#17152d"/>
+  <text x="470" y="531">AV. DAS PISTAS</text>
+  <rect x="606" y="728" width="247" height="26" fill="#17152d"/>
+  <text x="730" y="746">MARGINAL DA FEIRA</text>
+  <text transform="translate(50 418) rotate(-90)">RUA DAS OFICINAS</text>
+  <text transform="translate(1152 418) rotate(90)">AV. DO TERMINAL</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M600 450V525H860V95H600V170" stroke="#19162d" stroke-width="19"/>
+  <path d="M600 450V525H860V95H600V170" stroke="#ff815d" stroke-width="10"/>
+  <path d="M600 450H513L397 395V213L440 170H600" stroke="#17152d" stroke-width="18"/>
+  <path d="M600 450H513L397 395V213L440 170H600" stroke="#d1ff60" stroke-width="8" stroke-dasharray="13 15"/>
+</g>
+<use xlink:href="#seta" transform="translate(724 525)"/>
+<use xlink:href="#seta" transform="translate(860 368) rotate(-90)"/>
+<use xlink:href="#seta" transform="translate(731 95) rotate(180)"/>
+<use xlink:href="#ponto" x="600" y="170"/><use xlink:href="#ponto" x="600" y="450"/>
+<g font-family="Arial, sans-serif" font-weight="bold" font-size="23" text-anchor="middle" fill="#fff9eb">
+  <g fill="#252140">
+    <rect x="115" y="168" width="190" height="68" rx="7"/><rect x="411" y="197" width="159" height="68" rx="7"/>
+    <rect x="634" y="166" width="193" height="75" rx="7"/><rect x="892" y="168" width="196" height="68" rx="7"/>
+    <rect x="115" y="383" width="190" height="68" rx="7"/><rect x="412" y="337" width="159" height="68" rx="7" fill="#173f43"/>
+    <rect x="634" y="378" width="193" height="75" rx="7"/><rect x="895" y="383" width="190" height="68" rx="7"/>
+    <rect x="115" y="598" width="190" height="68" rx="7"/><rect x="375" y="598" width="190" height="68" rx="7"/>
+    <rect x="635" y="598" width="190" height="68" rx="7"/><rect x="895" y="598" width="190" height="68" rx="7"/>
+  </g>
+  <g fill="#bbb5eb" font-size="18" letter-spacing="1.5">
+    <text x="210" y="191">A1</text><text x="490" y="220">B1</text><text x="730" y="193" fill="#d1ff60">C1 · CHEGADA</text><text x="990" y="191">D1</text>
+    <text x="210" y="406">A2</text><text x="491" y="360" fill="#a4e3ce">B2</text><text x="730" y="405" fill="#ff997b">C2 · SAÍDA</text><text x="990" y="406">D2</text>
+    <text x="210" y="621">A3</text><text x="470" y="621">B3</text><text x="730" y="621">C3</text><text x="990" y="621">D3</text>
+  </g>
+  <text x="210" y="221">Oficina</text><text x="490" y="250">Galeria</text><text x="730" y="225">Cine Farol</text><text x="990" y="221">Rádio Fuga FM</text>
+  <text x="210" y="436">Pátio Atlas</text><text x="491" y="390" font-size="20">Praça do Disco</text><text x="730" y="438">Clube Vão</text><text x="990" y="436">Hotel Garça</text>
+  <text x="210" y="651">Viaduto</text><text x="470" y="651">Posto 24h</text><text x="730" y="651">Mercado</text><text x="990" y="651">Terminal</text>
+</g>
+<use xlink:href="#interior" x="126" y="178"/><use xlink:href="#interior" x="903" y="178"/><use xlink:href="#interior" x="643" y="389"/>
+<path d="M64 780H1136" stroke="#494565" stroke-width="2"/>
+<g fill="#fff9eb" font-family="Arial, sans-serif" font-size="23">
+  <path d="M66 825h69" stroke="#d1ff60" stroke-width="8" stroke-linecap="round" stroke-dasharray="11 14"/>
+  <text x="158" y="833">Atalho a pé</text>
+  <path d="M386 825h70" stroke="#ff815d" stroke-width="9" stroke-linecap="round"/>
+  <use xlink:href="#seta" transform="translate(434 825)"/>
+  <text x="480" y="833">Caminho de carro</text>
+  <use xlink:href="#interior" x="812" y="818"/>
+  <text x="844" y="833">Interior acessível</text>
+  <text x="64" y="878" font-size="18" letter-spacing="1" fill="#b6b1d4">FUGA FM   /   MISSÃO 01</text>
+  <text x="1136" y="878" font-size="18" text-anchor="end" letter-spacing="1" fill="#b6b1d4">MAPA ESQUEMÁTICO   •   SEM ESCALA</text>
+</g>
+</svg>
